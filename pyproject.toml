@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pharmacy-sales-agent"
+version = "0.1.0"
+description = "Inbound pharmacy sales agent simulation for TJM Labs"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "requests>=2.32.0",
+    "openai>=1.30.0",
+    "python-dotenv>=1.0.1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
